@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f2e25">
+  <meta name="description" content="A little interactive Christmas letter, made especially for you.">
+  <title>For Telanggg, this Christmas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <section class="intro" aria-label="A letter for Telanggg">
+    <p class="to">For Kristel Ann</p>
+    <button class="envelope" type="button" aria-label="Open your letter">
+      <span class="letter">Merry Christmas,<br><b>telanggg ♥</b></span>
+      <span class="pocket"></span><span class="flap"></span><span class="wax">★</span>
+    </button>
+    <p class="tap" aria-live="polite">Tap the seal</p>
+    <div class="burst" aria-hidden="true"></div>
+  </section>
+  <div class="lights" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#book"><span class="seal">★</span><span>Merry Christmas!</span></a>
+    <button class="sound" type="button" aria-pressed="false">♪ music off</button>
+  </header>
+  <main class="book-area" id="book">
+    <div class="book-caption"><span>one little book</span><span>page <b id="page-number">1</b> of 5</span></div>
+    <div class="storybook"><div class="page-stack"><div class="book-page incoming-page"></div><div class="book-page current-page"></div></div></div>
+    <nav class="book-controls" aria-label="Book navigation">
+      <button class="turn previous" type="button">‹ Back</button>
+      <div class="page-dots"></div>
+      <button class="turn next" type="button">Next page ›</button>
+    </nav>
+    <p class="turn-hint">Swipe the page, pull the folded corner, or use your arrow keys.</p>
+  </main>
+  <footer><span class="seal small">★</span><p>made with a full heart<br><small>and probably too much wrapping paper</small></p><span>♥</span></footer>
+  <noscript><style>.intro{display:none}body.locked{overflow:auto}</style></noscript>
+  <script src="script.js"></script>
+</body>
+</html>
